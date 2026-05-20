@@ -1,4 +1,4 @@
-from llmjson import loads
+from jsonrepair import loads
 
 
 def test_true_literal():

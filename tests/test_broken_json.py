@@ -2,7 +2,7 @@ import math
 
 import pytest
 
-from llmjson import loads
+from jsonrepair import loads
 
 _SKIP = object()
 

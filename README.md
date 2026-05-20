@@ -1,8 +1,8 @@
-# llmjson
+# json-repair-engine
 
-[![CI](https://github.com/dinis-a/llmjson/actions/workflows/test-and-publish.yml/badge.svg)](https://github.com/dinis-a/llmjson/actions)
-[![PyPI version](https://img.shields.io/pypi/v/llmjson)](https://pypi.org/project/llmjson/)
-[![Python](https://img.shields.io/pypi/pyversions/llmjson)](https://pypi.org/project/llmjson/)
+[![CI](https://github.com/dinis-a/json-repair-engine/actions/workflows/test-and-publish.yml/badge.svg)](https://github.com/dinis-a/json-repair-engine/actions)
+[![PyPI version](https://img.shields.io/pypi/v/json-repair-engine)](https://pypi.org/project/json-repair-engine/)
+[![Python](https://img.shields.io/pypi/pyversions/json-repair-engine)](https://pypi.org/project/json-repair-engine/)
 
 A JSON repair engine built for LLM-generated output. Fixes common syntax errors and produces a structured diagnostic report for every repair.
 
@@ -10,7 +10,7 @@ A JSON repair engine built for LLM-generated output. Fixes common syntax errors 
 
 LLMs frequently emit malformed JSON — trailing commas, Python-style literals (`True`, `False`, `None`), unquoted keys, unterminated structures, comments, single-quoted strings, and more. Standard JSON parsers reject these outright, forcing brittle regex workarounds in every integration.
 
-Most repair tools fix silently. `llmjson` explains every change.
+Most repair tools fix silently. `json-repair-engine` explains every change.
 
 ## Features
 
@@ -33,7 +33,7 @@ Most repair tools fix silently. `llmjson` explains every change.
 ## Installation
 
 ```bash
-pip install llmjson
+pip install json-repair-engine
 ```
 
 ## Usage
@@ -41,7 +41,7 @@ pip install llmjson
 ### Python API
 
 ```python
-from llmjson import loads
+from jsonrepair import loads
 
 data, report = loads('{"ok": True, "items": [1, 2,],}')
 
@@ -58,7 +58,7 @@ for fix in report.fixes:
 ### CLI
 
 ```bash
-$ llmjson response.json
+$ jsonrepair response.json
 {
   "ok": true,
   "items": [1, 2]

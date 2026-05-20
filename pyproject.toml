@@ -1,10 +1,13 @@
+[tool.hatch.build.targets.wheel]
+packages = ["src/jsonrepair"]
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "llmjson"
-version = "0.1.6"
+name = "json-repair-engine"
+version = "0.1.7"
 description = "LLM-focused JSON repair engine with diagnostics and repair reports."
 readme = "README.md"
 license = {text = "MIT"}
@@ -31,9 +34,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/dinis-a/llmjson"
-Repository = "https://github.com/dinis-a/llmjson"
-Issues = "https://github.com/dinis-a/llmjson/issues"
+Homepage = "https://github.com/dinis-a/json-repair-engine"
+Repository = "https://github.com/dinis-a/json-repair-engine"
+Issues = "https://github.com/dinis-a/json-repair-engine/issues"
 
 [project.scripts]
-llmjson = "llmjson.cli:main"
+jsonrepair = "jsonrepair.cli:main"
