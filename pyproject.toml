@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llmjson"
+version = "0.1.6"
+description = "LLM-focused JSON repair engine with diagnostics and repair reports."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Dinis Akulov"}
+]
+requires-python = ">=3.10"
+
+dependencies = []
+
+keywords = [
+    "json",
+    "llm",
+    "ai",
+    "json repair",
+    "openai",
+    "parser"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent"
+]
+
+[project.urls]
+Homepage = "https://github.com/dinis-a/llmjson"
+Repository = "https://github.com/dinis-a/llmjson"
+Issues = "https://github.com/dinis-a/llmjson/issues"
+
+[project.scripts]
+llmjson = "llmjson.cli:main"
